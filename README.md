@@ -93,15 +93,11 @@
     <img src="https://img.shields.io/badge/GitHub-thefool403-181717?style=for-the-badge&logo=github">
   </a>
 
-  <a href="https://discord.gg/gYhVPvVWCN">
+  <a href="https://discord.gg/MMsv3MesK">
     <img src="https://img.shields.io/badge/Discord-Code%20%26%20Bots%20Lab-5865F2?style=for-the-badge&logo=discord">
   </a>
 
-  <!-- Replace YOUR_INVITE with the Code & Bot invite code, then uncomment:
-  <a href="https://discord.gg/YOUR_INVITE">
-    <img src="https://img.shields.io/badge/Discord-Code%20%26%20Bot-5865F2?style=for-the-badge&logo=discord">
-  </a>
-  -->
+
 
 </p>
 
