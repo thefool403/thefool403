@@ -1,10 +1,10 @@
 <!-- Banner / Typing Animation -->
 
 <h1 align="center">Hi 👋, I'm The Fool</h1>
-<h3 align="center">Developer • Reverse Engineer • Automation Builder</h3>
+<h3 align="center">Developer • Reverse Engineer • Automation Builder • Community Founder</h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?color=00FFAA&size=25&center=true&vCenter=true&width=600&lines=Reverse+Engineer;Python+Developer;Automation+Builder;API+Researcher;Bot+Developer" />
+<img src="https://readme-typing-svg.herokuapp.com?color=00FFAA&size=25&center=true&vCenter=true&width=600&lines=Reverse+Engineer;Python+Developer;Automation+Builder;API+Researcher;Bot+Developer;Community+Founder" />
 </p>
 
 ---
@@ -16,8 +16,10 @@
 - 🔐 Researching **network traffic, security & protocol analysis**
 - 🤖 Developing **bots (Discord, Telegram, WhatsApp, Instagram)**
 - ⚡ Creating **WebSocket clients & automation frameworks**
+- 🌍 Running **Code & Bot**, a developer community for people who code, build and automate
 
 ---
+
 
 # 🧰 Tech Stack
 
@@ -46,6 +48,7 @@
 
 ### 🤖 Bot Development
 ![Discord](https://img.shields.io/badge/Discord-Bots-5865F2?style=for-the-badge&logo=discord)
+![discord.js](https://img.shields.io/badge/discord.js-Candy%20Bot-5865F2?style=for-the-badge&logo=discord)
 ![Telegram](https://img.shields.io/badge/Telegram-Bots-26A5E4?style=for-the-badge&logo=telegram)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-Automation-25D366?style=for-the-badge&logo=whatsapp)
 ![Instagram](https://img.shields.io/badge/Instagram-Automation-E4405F?style=for-the-badge&logo=instagram)
@@ -74,10 +77,12 @@
 
 # 🧠 Current Focus
 
-- 🚀 Scaling automation systems  
-- 🔍 Advanced API reverse engineering  
-- ⚡ High-performance backend (FastAPI / Async systems)  
-- 🤖 Smart bot ecosystems  
+- 🌱 Growing the **Code & Bot** community
+- 🍬 Expanding **Candy** with smarter community automation
+- 🚀 Scaling automation systems
+- 🔍 Advanced API reverse engineering
+- ⚡ High-performance backend (FastAPI / Async systems)
+- 🤖 Smart bot ecosystems
 
 ---
 
@@ -89,8 +94,14 @@
   </a>
 
   <a href="https://discord.gg/gYhVPvVWCN">
-    <img src="https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=for-the-badge&logo=discord">
+    <img src="https://img.shields.io/badge/Discord-Code%20%26%20Bots%20Lab-5865F2?style=for-the-badge&logo=discord">
   </a>
+
+  <!-- Replace YOUR_INVITE with the Code & Bot invite code, then uncomment:
+  <a href="https://discord.gg/YOUR_INVITE">
+    <img src="https://img.shields.io/badge/Discord-Code%20%26%20Bot-5865F2?style=for-the-badge&logo=discord">
+  </a>
+  -->
 
 </p>
 
